@@ -4,7 +4,7 @@ A complete, production-ready, mobile-first, and highly-optimized webinar registr
 
 ---
 
-live linke: -->  https://akashdavidkumar.github.io/AI_webinar-/
+live linke: -->  https://wejag.github.io/AI-Powered-Full-Stack-Web-Development/
 
 ---
 ## 🚀 Key Features
