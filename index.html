@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Full Stack Web Development | WeJAG Tech Live Webinar</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Join WeJAG Tech's AI-Powered Full Stack Web Development live webinar. Learn how HTML, CSS, JavaScript, React, Node.js, Express, and MySQL connect while using AI coding tools responsibly.">
+    <meta name="keywords" content="Full Stack Web Development, AI-Assisted Coding, React, Node.js, Express, MySQL, Prompt Engineering, WeJAG Tech, Live Webinar">
+    <meta name="author" content="WeJAG Tech">
+    
+    <!-- Open Graph (Facebook / LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AI-Powered Full Stack Web Development | WeJAG Tech Live Webinar">
+    <meta property="og:description" content="From programming fundamentals to AI-assisted application development. Join WeJAG Tech's 120-minute live hands-on full-stack webinar.">
+    <meta property="og:image" content="images/logo.jpeg">
+    <meta property="og:url" content="https://wejagtech.com/ai-fullstack-webinar">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="AI-Powered Full Stack Web Development | WeJAG Tech Live Webinar">
+    <meta name="twitter:description" content="From programming fundamentals to AI-assisted application development. Join WeJAG Tech's 120-minute live hands-on full-stack webinar.">
+
+    <!-- Icons & Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Dynamic Theme Initializer script (defaults to Dark Mode, prevents theme flashing) -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            if (savedTheme === 'dark') {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+<body>
+
+    <!-- SYSTEM SCREEN PRE-LOADER -->
+    <div id="loader-screen" class="loader-screen">
+        <img src="images/logo.jpeg" alt="WeJAG Tech Logo" style="height: 56px; width: auto; border-radius: 10px; background: #fff; padding: 4px; box-shadow: var(--shadow-md);">
+        <div class="loader-spinner"></div>
+        <h4 style="font-weight: 700; color: var(--primary); letter-spacing: 0.5px;">WeJAG Tech</h4>
+        <p style="font-size: 0.85rem; color: var(--text-muted);">Initializing Full-Stack Learning Environment...</p>
+    </div>
+
+    <!-- SCROLL PROGRESS INDICATOR -->
+    <div class="scroll-progress-container">
+        <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpeg" alt="WeJAG Tech Logo">
+                WeJAG <span>Tech</span>
+            </a>
+            
+            <nav id="nav-menu" class="nav-menu">
+                <a href="#about" class="nav-link">Why Attend</a>
+                <a href="#curriculum" class="nav-link">What You'll Learn</a>
+                <a href="#benefits" class="nav-link">Giveaways</a>
+                <a href="#trainer" class="nav-link">Trainer</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <!-- Theme toggle dark/light mode button -->
+                <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                
+                <a href="register.html" class="btn btn-primary pulse-primary"><i class="fas fa-user-plus"></i> <span>Register Now</span></a>
+                
+                <!-- Responsive hamburger toggler -->
+                <div id="menu-toggle" class="menu-toggle" aria-label="Open Navigation Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO SECTION -->
+    <section class="hero">
+        <div class="particle-background"></div>
+        <div class="container grid-2">
+            
+            <!-- Hero content left -->
+            <div class="hero-content">
+                <span class="badge"><i class="fas fa-bolt"></i> WeJAG Tech Presents</span>
+                <h1 class="hero-title">AI-Powered Full Stack <span>Web Development</span></h1>
+                <p class="hero-subtitle">From Programming Fundamentals to AI-Assisted Application Development</p>
+                <p class="hero-description">Learn how a web application comes together from scratch—connecting HTML, CSS, JavaScript, React, Node.js, Express, and MySQL concepts—while using modern AI coding tools responsibly to build, inspect, and test real projects.</p>
+                
+                <!-- Webinar details highlights -->
+                <div class="hero-meta">
+                    <div class="meta-item"><i class="far fa-clock"></i> 2 Hours (120 Mins)</div>
+                    <div class="meta-item"><i class="fas fa-video"></i> Live Online (Google Meet)</div>
+                    <div class="meta-item"><i class="fas fa-layer-group"></i> Beginner to Practical Intermediate</div>
+                    <div class="meta-item fee"><i class="fas fa-tags"></i> <span class="dynamic-price-text">₹50</span> Only</div>
+                </div>
+
+                <!-- Call to actions -->
+                <div class="hero-buttons">
+                    <a href="register.html" class="btn btn-primary"><i class="fas fa-arrow-right"></i> Register For <span class="dynamic-price-text">₹50</span></a>
+                    <a href="#curriculum" class="btn btn-secondary"><i class="fas fa-list-ul"></i> View Curriculum</a>
+                </div>
+
+                <!-- Interactive Countdown widget -->
+                <div class="countdown-box glass-card">
+                    <div class="countdown-title">Next Live Session Starts In:</div>
+                    <div class="countdown-timer">
+                        <div class="countdown-item">
+                            <div id="days" class="countdown-number">00</div>
+                            <div class="countdown-label">Days</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div id="hours" class="countdown-number">00</div>
+                            <div class="countdown-label">Hours</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div id="minutes" class="countdown-number">00</div>
+                            <div class="countdown-label">Mins</div>
+                        </div>
+                        <div class="countdown-item">
+                            <div id="seconds" class="countdown-number">00</div>
+                            <div class="countdown-label">Secs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero illustration right: Modern AI Full-Stack Code Editor & API Dashboard -->
+            <div class="hero-illustration-container">
+                <div class="floating-icon f-icon-1" title="React.js"><i class="fab fa-react"></i></div>
+                <div class="floating-icon f-icon-2" title="Node.js"><i class="fab fa-node-js"></i></div>
+                <div class="floating-icon f-icon-3" title="HTML5"><i class="fab fa-html5"></i></div>
+                <div class="floating-icon f-icon-4" title="AI-Assisted Coding"><i class="fas fa-wand-magic-sparkles"></i></div>
+                
+                <svg class="hero-svg-illustration" viewBox="0 0 520 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#6366F1" />
+                            <stop offset="100%" stop-color="#06B6D4" />
+                        </linearGradient>
+                        <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#10B981" />
+                            <stop offset="100%" stop-color="#06B6D4" />
+                        </linearGradient>
+                        <linearGradient id="orbitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#6366F1" stop-opacity="0.45"/>
+                            <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.05"/>
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Ambient Tech Orbit Rings -->
+                    <circle cx="260" cy="250" r="220" stroke="url(#orbitGrad)" stroke-width="1.5" stroke-dasharray="8 8"/>
+                    <circle cx="260" cy="250" r="165" stroke="url(#orbitGrad)" stroke-width="1"/>
+                    <circle cx="260" cy="250" r="115" fill="rgba(99, 102, 241, 0.08)"/>
+
+                    <!-- Main IDE / Browser Window -->
+                    <rect x="65" y="75" width="390" height="275" rx="16" fill="#0F172A" stroke="rgba(99, 102, 241, 0.45)" stroke-width="2"/>
+                    <!-- Window Top Bar -->
+                    <rect x="65" y="75" width="390" height="38" rx="16" fill="#1E293B"/>
+                    <rect x="65" y="97" width="390" height="16" fill="#1E293B"/>
+                    <circle cx="88" cy="94" r="5" fill="#EF4444"/>
+                    <circle cx="106" cy="94" r="5" fill="#F59E0B"/>
+                    <circle cx="124" cy="94" r="5" fill="#10B981"/>
+                    <rect x="165" y="86" width="190" height="16" rx="8" fill="#0F172A"/>
+                    <text x="260" y="97" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9" text-anchor="middle">student-app / api.js</text>
+
+                    <!-- Left Sidebar (File Tree) -->
+                    <rect x="75" y="122" width="82" height="216" rx="8" fill="#111827"/>
+                    <rect x="85" y="136" width="52" height="6" rx="3" fill="#6366F1" opacity="0.8"/>
+                    <rect x="92" y="152" width="48" height="5" rx="2.5" fill="#64748B" opacity="0.6"/>
+                    <rect x="92" y="166" width="56" height="5" rx="2.5" fill="#06B6D4" opacity="0.85"/>
+                    <rect x="92" y="180" width="42" height="5" rx="2.5" fill="#64748B" opacity="0.6"/>
+                    <rect x="85" y="202" width="50" height="6" rx="3" fill="#10B981" opacity="0.75"/>
+                    <rect x="92" y="218" width="46" height="5" rx="2.5" fill="#64748B" opacity="0.6"/>
+                    <rect x="92" y="232" width="54" height="5" rx="2.5" fill="#64748B" opacity="0.6"/>
+
+                    <!-- Code Editor Lines -->
+                    <rect x="172" y="134" width="70" height="7" rx="3.5" fill="#6366F1"/>
+                    <rect x="248" y="134" width="95" height="7" rx="3.5" fill="#06B6D4"/>
+                    <rect x="184" y="154" width="120" height="7" rx="3.5" fill="#94A3B8" opacity="0.7"/>
+                    <rect x="312" y="154" width="60" height="7" rx="3.5" fill="#10B981"/>
+                    <rect x="184" y="174" width="160" height="7" rx="3.5" fill="#CBD5E1" opacity="0.5"/>
+                    <rect x="196" y="194" width="90" height="7" rx="3.5" fill="#3B82F6"/>
+                    <rect x="294" y="194" width="110" height="7" rx="3.5" fill="#94A3B8" opacity="0.6"/>
+                    <rect x="184" y="214" width="135" height="7" rx="3.5" fill="#06B6D4" opacity="0.8"/>
+                    <rect x="172" y="234" width="55" height="7" rx="3.5" fill="#6366F1"/>
+
+                    <!-- AI Prompt Bar inside IDE -->
+                    <rect x="170" y="264" width="270" height="62" rx="10" fill="rgba(99, 102, 241, 0.14)" stroke="url(#heroGrad)" stroke-width="1.5"/>
+                    <circle cx="192" cy="295" r="12" fill="url(#heroGrad)"/>
+                    <path d="M192 287L194 293L200 295L194 297L192 303L190 297L184 295L190 293Z" fill="#FFFFFF"/>
+                    <text x="214" y="290" fill="#F8FAFC" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="11">AI Assistant Ready</text>
+                    <text x="214" y="307" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9">POST /api/students -> 200 OK</text>
+
+                    <!-- Connected API & Database Nodes at Bottom -->
+                    <line x1="175" y1="350" x2="175" y2="386" stroke="#6366F1" stroke-width="2" stroke-dasharray="4 4"/>
+                    <line x1="260" y1="350" x2="260" y2="386" stroke="#06B6D4" stroke-width="2" stroke-dasharray="4 4"/>
+                    <line x1="345" y1="350" x2="345" y2="386" stroke="#10B981" stroke-width="2" stroke-dasharray="4 4"/>
+
+                    <rect x="115" y="386" width="108" height="44" rx="10" fill="#111827" stroke="#6366F1" stroke-width="1.5"/>
+                    <text x="169" y="412" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-weight="600" font-size="11" text-anchor="middle">React UI</text>
+
+                    <rect x="232" y="386" width="108" height="44" rx="10" fill="#111827" stroke="#06B6D4" stroke-width="1.5"/>
+                    <text x="286" y="412" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-weight="600" font-size="11" text-anchor="middle">Express API</text>
+
+                    <rect x="349" y="386" width="108" height="44" rx="10" fill="#111827" stroke="#10B981" stroke-width="1.5"/>
+                    <text x="403" y="412" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-weight="600" font-size="11" text-anchor="middle">MySQL DB</text>
+                </svg>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- MOBILE STICKY CTA BAR -->
+    <div class="sticky-mobile-cta">
+        <div class="fee-info">
+            <span class="fee-val"><span class="dynamic-price-text">₹50</span> Only</span>
+            <span class="fee-lbl">Limited Live Seats!</span>
+        </div>
+        <a href="register.html" class="btn btn-primary pulse-primary">Register Now</a>
+    </div>
+
+    <!-- SECTION 2: ABOUT WEBINAR -->
+    <section id="about" class="about section-padding">
+        <div class="container text-center">
+            <span class="badge">About The Webinar</span>
+            <h2 class="section-title">Why Attend This <span>Webinar?</span></h2>
+            <p class="section-subtitle">Bridge the gap between programming basics and real-world full-stack development using modern AI workflows.</p>
+            
+            <div class="grid-3 about-cards">
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-sitemap"></i></div>
+                    <h3 class="about-card-title">End-to-End Full-Stack Clarity</h3>
+                    <p class="about-card-text">Understand how frontend, backend, REST APIs, and databases connect using one consistent <strong>Student Management System</strong> prototype.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3 class="about-card-title">Live Hands-On Demonstrations</h3>
+                    <p class="about-card-text">Watch live builds of a responsive registration page, a Node.js/Express REST API tested in Postman, and an interactive React dashboard.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="about-card-title">Responsible AI-Assisted Coding</h3>
+                    <p class="about-card-text">Learn structured prompt engineering with tools like Google Antigravity, ChatGPT, and Gemini—while mastering how to review, debug, and verify AI-generated code.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: WHAT YOU WILL LEARN -->
+    <section id="curriculum" class="learn section-padding">
+        <div class="container text-center">
+            <span class="badge">120-Minute Curriculum</span>
+            <h2 class="section-title">What You Will <span>Learn?</span></h2>
+            <p class="section-subtitle">6 focused, practical modules taking you from AI-assisted workflows to full-stack architecture.</p>
+            
+            <div class="grid-3">
+                <div class="learn-card glass-card">
+                    <div class="learn-icon"><i class="fas fa-robot"></i></div>
+                    <h4 class="learn-card-title">1. AI in Modern Software Development</h4>
+                    <p class="learn-card-desc">Distinguish between traditional, AI-assisted, and agentic workflows, plus security, privacy, and responsible AI practices.</p>
+                </div>
+                <div class="learn-card glass-card">
+                    <div class="learn-icon"><i class="fas fa-terminal"></i></div>
+                    <h4 class="learn-card-title">2. AI Tools &amp; Prompt Engineering</h4>
+                    <p class="learn-card-desc">Master structured prompting (Role, Goal, Context, Constraints, Verification) using Google Antigravity, ChatGPT, Gemini, VS Code, Figma, and Postman.</p>
+                </div>
+                <div class="learn-card glass-card">
+                    <div class="learn-icon"><i class="fab fa-html5"></i></div>
+                    <h4 class="learn-card-title">3. HTML5, CSS3 &amp; JavaScript Live Demo</h4>
+                    <p class="learn-card-desc">Build and test a responsive Student Registration page with clean semantics, modern CSS layout, and client-side form validation.</p>
+                </div>
+                <div class="learn-card glass-card">
+                    <div class="learn-icon"><i class="fab fa-node-js"></i></div>
+                    <h4 class="learn-card-title">4. Node.js, Express.js &amp; REST APIs</h4>
+                    <p class="learn-card-desc">Understand client-server architecture, HTTP methods (<code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>DELETE</code>), and run a live Express API returning JSON tested in Postman.</p>
+                </div>
+                <div class="learn-card glass-card">
+                    <div class="learn-icon"><i class="fab fa-react"></i></div>
+                    <h4 class="learn-card-title">5. React.js Fundamentals &amp; Dashboard</h4>
+                    <p class="learn-card-desc">Learn components, JSX, props, <code>useState</code>, and event handling by building an interactive Student Dashboard with Vite.</p>
+                </div>
+                <div class="learn-card glass-card">
+                    <div class="learn-icon"><i class="fas fa-database"></i></div>
+                    <h4 class="learn-card-title">6. Full-Stack Workflow &amp; MySQL Concepts</h4>
+                    <p class="learn-card-desc">Trace the complete request lifecycle from React to Express to MySQL relational tables, and get a clear post-webinar learning roadmap.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: WHO CAN ATTEND -->
+    <section class="attendees section-padding">
+        <div class="container text-center">
+            <span class="badge">Target Audience</span>
+            <h2 class="section-title">Who Can <span>Attend?</span></h2>
+            <p class="section-subtitle">Designed for learners, students, and aspiring developers ready to build modern web applications.</p>
+            
+            <div class="grid-3" style="justify-content: center;">
+                <div class="attendee-card glass-card">
+                    <div class="attendee-icon"><i class="fas fa-user-graduate"></i></div>
+                    <div class="attendee-info">
+                        <h4>Undergraduate &amp; College Students</h4>
+                        <p>Connect classroom concepts with real-world full-stack web architecture and project demos.</p>
+                    </div>
+                </div>
+                <div class="attendee-card glass-card">
+                    <div class="attendee-icon"><i class="fas fa-seedling"></i></div>
+                    <div class="attendee-info">
+                        <h4>Coding Beginners</h4>
+                        <p>See how HTML, CSS, JavaScript, APIs, and databases fit together in plain, clear steps.</p>
+                    </div>
+                </div>
+                <div class="attendee-card glass-card">
+                    <div class="attendee-icon"><i class="fas fa-layer-group"></i></div>
+                    <div class="attendee-info">
+                        <h4>Aspiring Full-Stack Developers</h4>
+                        <p>Understand the React + Node.js/Express + MySQL stack end-to-end with live code.</p>
+                    </div>
+                </div>
+                <div class="attendee-card glass-card">
+                    <div class="attendee-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                    <div class="attendee-info">
+                        <h4>Students Exploring AI Coding Tools</h4>
+                        <p>Learn how to use Google Antigravity, ChatGPT, and Gemini effectively without blind copy-pasting.</p>
+                    </div>
+                </div>
+                <div class="attendee-card glass-card">
+                    <div class="attendee-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="attendee-info">
+                        <h4>Anyone Interested in Modern Web Tech</h4>
+                        <p>Get a structured 7-stage roadmap to continue building, testing, and deploying projects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: BENEFITS / GIVEAWAYS -->
+    <section id="benefits" class="benefits section-padding">
+        <div class="container text-center">
+            <span class="badge">Participant Takeaways</span>
+            <h2 class="section-title">What Participants <span>Receive</span></h2>
+            <p class="section-subtitle">Enroll today to unlock all 6 practical resources, demo codebases, and community perks.</p>
+            
+            <div class="benefits-grid">
+                <!-- Benefits items grid left -->
+                <div class="benefits-list">
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon"><i class="fas fa-award"></i></div>
+                        <h4 class="benefit-title">WeJAG Tech Participation Certificate</h4>
+                        <p class="benefit-desc">Verifiable digital certificate from WeJAG Tech to showcase on your resume and LinkedIn.</p>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon"><i class="fas fa-code"></i></div>
+                        <h4 class="benefit-title">Complete Demo Source Code</h4>
+                        <p class="benefit-desc">HTML/CSS/JS registration form, Express REST API, and React Dashboard starter files.</p>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon"><i class="fas fa-file-code"></i></div>
+                        <h4 class="benefit-title">Prompt Engineering Cheat Sheet</h4>
+                        <p class="benefit-desc">Reusable prompt templates for frontend UI, backend APIs, and systematic debugging.</p>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon"><i class="fas fa-map-signs"></i></div>
+                        <h4 class="benefit-title">Full-Stack Learning Roadmap</h4>
+                        <p class="benefit-desc">7-stage guide from Web Foundations to GitHub &amp; Deployment for post-webinar growth.</p>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon"><i class="fas fa-video"></i></div>
+                        <h4 class="benefit-title">Webinar Recording Access</h4>
+                        <p class="benefit-desc">Review the live coding demos, Postman tests, and walkthroughs anytime at your own pace.</p>
+                    </div>
+                    <div class="benefit-item glass-card">
+                        <div class="benefit-icon"><i class="fab fa-whatsapp"></i></div>
+                        <h4 class="benefit-title">VIP WhatsApp Community Access</h4>
+                        <p class="benefit-desc">Connect with mentors and peers via the official WeJAG Tech WhatsApp group.</p>
+                    </div>
+                </div>
+
+                <!-- visual card mockup right -->
+                <div class="benefit-mockup-wrapper">
+                    <div class="benefit-badge-floating b-floating-1"><i class="fas fa-check-circle"></i> <span>Full-Stack Source Code</span></div>
+                    <div class="benefit-badge-floating b-floating-2"><i class="fas fa-check-circle"></i> <span>Prompt Cheat Sheet</span></div>
+                    
+                    <svg viewBox="0 0 400 350" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; max-width: 380px;">
+                        <rect x="20" y="20" width="360" height="310" rx="20" fill="rgba(16, 185, 129, 0.08)" stroke="#10B981" stroke-width="2"/>
+                        <circle cx="200" cy="145" r="58" fill="rgba(16, 185, 129, 0.16)"/>
+                        <path d="M178 145L193 160L224 129" stroke="#10B981" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="75" y="235" width="250" height="32" rx="8" fill="#10B981" />
+                        <text x="200" y="255" fill="#fff" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12" text-anchor="middle">ALL 6 RESOURCES INCLUDED</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: TRAINER SECTION -->
+    <section id="trainer" class="trainer section-padding">
+        <div class="container text-center">
+            <span class="badge">Lead Instructor</span>
+            <h2 class="section-title">Meet Your <span>Trainer</span></h2>
+            <p class="section-subtitle">Guided by a WeJAG Tech full-stack engineer focused on practical architecture and responsible AI workflows.</p>
+            
+            <div class="trainer-card-container">
+                <div class="trainer-card glass-card">
+                    <div class="trainer-image-wrapper">
+                        <!-- Clean placeholder developer avatar SVG (swap with trainer photo anytime) -->
+                        <svg class="trainer-img" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="50" fill="#0F172A"/>
+                            <circle cx="50" cy="36" r="15" fill="#3B82F6" opacity="0.25"/>
+                            <circle cx="50" cy="36" r="12" fill="#E2E8F0"/>
+                            <path d="M22 84 C22 64, 34 58, 50 58 C66 58, 78 64, 78 84" fill="#6366F1"/>
+                            <path d="M40 58 L50 68 L60 58" fill="#06B6D4"/>
+                            <rect x="38" y="32" width="10" height="7" rx="2" stroke="#0F172A" stroke-width="1.5" fill="none"/>
+                            <rect x="52" y="32" width="10" height="7" rx="2" stroke="#0F172A" stroke-width="1.5" fill="none"/>
+                            <line x1="48" y1="35.5" x2="52" y2="35.5" stroke="#0F172A" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="trainer-info" style="text-align: left;">
+                        <span class="trainer-role">Full Stack Web Development &amp; AI-Assisted Engineering — WeJAG Tech</span>
+                        <h3 class="trainer-name">WeJAG Tech Lead Instructor</h3>
+                        <p class="trainer-bio">Specializing in modern full-stack JavaScript architectures and AI-assisted software engineering, our WeJAG Tech instructor breaks down complex frontend, REST API, and relational database concepts into clear, live-coded walkthroughs—helping students and aspiring developers build and verify real applications with confidence.</p>
+                        
+                        <div class="trainer-features">
+                            <span class="trainer-tag">React &amp; Vite</span>
+                            <span class="trainer-tag">Node.js &amp; Express</span>
+                            <span class="trainer-tag">MySQL Architecture</span>
+                            <span class="trainer-tag">AI-Assisted Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: WEBINAR OUTCOMES / TIMELINE -->
+    <section class="outcomes section-padding">
+        <div class="container text-center">
+            <span class="badge">120-Minute Agenda</span>
+            <h2 class="section-title">Your Learning <span>Journey</span></h2>
+            <p class="section-subtitle">Follow a structured 6-step progression across the 2-hour live session.</p>
+            
+            <div class="timeline">
+                <div class="timeline-item left-item">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-num">01</div>
+                        <h3 class="timeline-title">AI Workflow &amp; Prompting</h3>
+                        <p class="timeline-desc">Learn how to guide AI assistants effectively and verify their output.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right-item">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-num">02</div>
+                        <h3 class="timeline-title">Frontend Foundations</h3>
+                        <p class="timeline-desc">Structure, style, and validate a live registration page with HTML, CSS &amp; JS.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left-item">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-num">03</div>
+                        <h3 class="timeline-title">Backend &amp; REST APIs</h3>
+                        <p class="timeline-desc">Launch a Node.js + Express server and inspect JSON responses in Postman.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right-item">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-num">04</div>
+                        <h3 class="timeline-title">Interactive React UI</h3>
+                        <p class="timeline-desc">Build a dynamic, state-driven Student Dashboard with React &amp; Vite.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left-item">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-num">05</div>
+                        <h3 class="timeline-title">Database &amp; Architecture</h3>
+                        <p class="timeline-desc">Connect the full-stack picture with MySQL tables and API request lifecycles.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right-item">
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-num">06</div>
+                        <h3 class="timeline-title">Certification &amp; Roadmap</h3>
+                        <p class="timeline-desc">Earn your WeJAG Tech certificate and follow a clear path to full-stack mastery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: CERTIFICATE PREVIEW -->
+    <section class="certificate section-padding">
+        <div class="container text-center">
+            <span class="badge">Verified Credentials</span>
+            <h2 class="section-title">Your Official <span>Certificate</span></h2>
+            <p class="section-subtitle">Earn a recognized participation certificate issued by WeJAG Tech to highlight your full-stack &amp; AI skills.</p>
+            
+            <div id="certificate-card" class="certificate-card glass-card cert-secure" data-preview="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550' fill='%230f172a'><rect x='10' y='10' width='780' height='530' rx='16' fill='%23f8fafc' stroke='%236366f1' stroke-width='8'/><rect x='25' y='25' width='750' height='500' fill='none' stroke='%2306b6d4' stroke-width='2' stroke-dasharray='10 5'/><path d='M25 25L80 25L25 80Z' fill='%236366f1'/><path d='M775 25L720 25L775 80Z' fill='%236366f1'/><path d='M25 525L80 525L25 470Z' fill='%236366f1'/><path d='M775 525L720 525L775 470Z' fill='%236366f1'/><text x='400' y='110' fill='%230f172a' font-family='Plus Jakarta Sans, sans-serif' font-weight='800' font-size='28' text-anchor='middle' letter-spacing='3'>WEJAG TECH</text><text x='400' y='150' fill='%234f46e5' font-family='Plus Jakarta Sans, sans-serif' font-weight='700' font-size='16' text-anchor='middle' letter-spacing='4'>CERTIFICATE OF PARTICIPATION</text><text x='400' y='215' fill='%23475569' font-family='Plus Jakarta Sans, sans-serif' font-size='15' font-style='italic' text-anchor='middle'>This is to proudly certify that</text><text x='400' y='270' fill='%230f172a' font-family='Plus Jakarta Sans, sans-serif' font-weight='700' font-size='32' text-anchor='middle'>[Your Name Here]</text><line x1='200' y1='286' x2='600' y2='286' stroke='%236366f1' stroke-width='2'/><text x='400' y='332' fill='%23475569' font-family='Plus Jakarta Sans, sans-serif' font-size='14' text-anchor='middle'>has successfully completed the live hands-on technical webinar on</text><text x='400' y='368' fill='%230f172a' font-family='Plus Jakarta Sans, sans-serif' font-weight='700' font-size='17' text-anchor='middle'>AI-POWERED FULL STACK WEB DEVELOPMENT: LIVE WEBINAR</text><text x='400' y='404' fill='%2364748b' font-family='Plus Jakarta Sans, sans-serif' font-size='12' text-anchor='middle'>Presented by WeJAG Tech | Duration: 120 Minutes</text><text x='200' y='486' fill='%230f172a' font-family='Plus Jakarta Sans, sans-serif' font-weight='700' font-size='12' text-anchor='middle'>WEJAG TECH</text><text x='200' y='503' fill='%2364748b' font-family='Plus Jakarta Sans, sans-serif' font-size='10' text-anchor='middle'>Authorized Signatory</text><text x='600' y='486' fill='%230f172a' font-family='Plus Jakarta Sans, sans-serif' font-weight='700' font-size='12' text-anchor='middle'>WEJAG TECH TEAM</text><text x='600' y='503' fill='%2364748b' font-family='Plus Jakarta Sans, sans-serif' font-size='10' text-anchor='middle'>Lead Instructor</text><circle cx='400' cy='475' r='30' fill='none' stroke='%2310b981' stroke-width='4'/><path d='M390 475L397 482L412 467' stroke='%2310b981' stroke-width='4' fill='none'/></svg>">
+                
+                <div class="certificate-img-container">
+                    <!-- Inline preview of SVG certificate -->
+                    <svg viewBox="0 0 800 550" class="certificate-img">
+                        <!-- Frame borders -->
+                        <rect x="10" y="10" width="780" height="530" rx="16" fill="var(--bg-main)" stroke="var(--primary)" stroke-width="8"/>
+                        <rect x="25" y="25" width="750" height="500" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="10 5"/>
+                        
+                        <!-- Badges/Decorations -->
+                        <path d="M25 25L80 25L25 80Z" fill="var(--primary)"/>
+                        <path d="M775 25L720 25L775 80Z" fill="var(--primary)"/>
+                        <path d="M25 525L80 525L25 470Z" fill="var(--primary)"/>
+                        <path d="M775 525L720 525L775 470Z" fill="var(--primary)"/>
+                        
+                        <!-- Copy -->
+                        <text x="400" y="110" fill="var(--text-main)" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="28" text-anchor="middle" letter-spacing="3">WEJAG TECH</text>
+                        <text x="400" y="150" fill="var(--primary)" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="16" text-anchor="middle" letter-spacing="4">CERTIFICATE OF PARTICIPATION</text>
+                        
+                        <text x="400" y="215" fill="var(--text-muted)" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-style="italic" text-anchor="middle">This is to proudly certify that</text>
+                        
+                        <text x="400" y="270" fill="var(--text-main)" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="32" text-anchor="middle">Webinar Participant</text>
+                        <line x1="200" y1="286" x2="600" y2="286" stroke="var(--primary)" stroke-width="2"/>
+                        
+                        <text x="400" y="332" fill="var(--text-muted)" font-family="Plus Jakarta Sans, sans-serif" font-size="14" text-anchor="middle">has successfully completed the live hands-on technical webinar on</text>
+                        <text x="400" y="368" fill="var(--text-main)" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="17" text-anchor="middle">AI-POWERED FULL STACK WEB DEVELOPMENT: LIVE WEBINAR</text>
+                        <text x="400" y="404" fill="var(--text-muted)" font-family="Plus Jakarta Sans, sans-serif" font-size="12" text-anchor="middle">Presented by WeJAG Tech | Duration: 120 Minutes</text>
+                        
+                        <!-- Signatures -->
+                        <text x="200" y="486" fill="var(--text-main)" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12" text-anchor="middle">WEJAG TECH</text>
+                        <text x="200" y="503" fill="var(--text-muted)" font-family="Plus Jakarta Sans, sans-serif" font-size="10" text-anchor="middle">Authorized Signatory</text>
+                        
+                        <text x="600" y="486" fill="var(--text-main)" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12" text-anchor="middle">WEJAG TECH TEAM</text>
+                        <text x="600" y="503" fill="var(--text-muted)" font-family="Plus Jakarta Sans, sans-serif" font-size="10" text-anchor="middle">Lead Instructor</text>
+                        
+                        <!-- Emerald verified seal -->
+                        <circle cx="400" cy="475" r="30" fill="none" stroke="var(--success)" stroke-width="4"/>
+                        <path d="M390 475L397 482L412 467" stroke="var(--success)" stroke-width="4" fill="none"/>
+                    </svg>
+                </div>
+                
+                <!-- Zoom Hover trigger Overlay -->
+                <div class="certificate-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <p class="cert-note"><i class="fas fa-info-circle"></i> Click on the certificate to preview full resolution. Right-click copy and downloads are restricted to protect credential integrity.</p>
+        </div>
+    </section>
+
+    <!-- ACCREDITATION CERTIFICATE POPUP MODAL -->
+    <div id="cert-modal" class="modal">
+        <div class="modal-content-wrapper">
+            <button id="modal-close" class="modal-close" aria-label="Close Preview">&times;</button>
+            <img id="modal-img" class="modal-img cert-secure" src="" alt="Certificate Large Preview">
+        </div>
+    </div>
+
+    <!-- SECTION 9: TESTIMONIALS SLIDER -->
+    <section class="testimonials section-padding">
+        <div class="container text-center">
+            <span class="badge">Participant Feedback</span>
+            <h2 class="section-title">What Learners <span>Say</span></h2>
+            <p class="section-subtitle">Feedback from students, aspiring developers, and past tech webinar participants.</p>
+            
+            <div class="testimonials-carousel glass-card">
+                <div class="testimonials-track">
+                    
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-quote">"Today's session was super clear and practical. Seeing how each piece connects made everything click!"</p>
+                            <svg class="testimonial-author-img" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="50" fill="var(--primary)"/>
+                                <text x="50" y="60" fill="#fff" font-weight="700" font-size="32" text-anchor="middle">MS</text>
+                            </svg>
+                            <h4 class="testimonial-author-name">Mosay</h4>
+                            <p class="testimonial-author-title">Tech Webinar Participant</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-quote">"Great session with step-by-step live explanations. Really helpful initiative for beginners!"</p>
+                            <svg class="testimonial-author-img" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="50" fill="var(--secondary)"/>
+                                <text x="50" y="60" fill="#fff" font-weight="700" font-size="32" text-anchor="middle">ES</text>
+                            </svg>
+                            <h4 class="testimonial-author-name">Edwin Stephano</h4>
+                            <p class="testimonial-author-title">Tech Workshop Attendee</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-quote">"Handled smoothly without any confusion and with great clarity. Thank you for the awesome walkthrough!"</p>
+                            <svg class="testimonial-author-img" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="50" fill="var(--success)"/>
+                                <text x="50" y="60" fill="#fff" font-weight="700" font-size="32" text-anchor="middle">KT</text>
+                            </svg>
+                            <h4 class="testimonial-author-name">Karthick</h4>
+                            <p class="testimonial-author-title">Aspiring Developer</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-quote">"Learned practical new workflows today. The live demo and Q&amp;A made complex topics easy to follow."</p>
+                            <svg class="testimonial-author-img" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="50" fill="var(--primary)"/>
+                                <text x="50" y="60" fill="#fff" font-weight="700" font-size="32" text-anchor="middle">AD</text>
+                            </svg>
+                            <h4 class="testimonial-author-name">Aadhi</h4>
+                            <p class="testimonial-author-title">Computer Science Learner</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 5 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-quote">"Learned modern technology tools and how to apply them step by step. Keep up the great work!"</p>
+                            <svg class="testimonial-author-img" viewBox="0 0 100 100">
+                                <circle cx="50" cy="50" r="50" fill="var(--secondary)"/>
+                                <text x="50" y="60" fill="#fff" font-weight="700" font-size="32" text-anchor="middle">JT</text>
+                            </svg>
+                            <h4 class="testimonial-author-name">Justin</h4>
+                            <p class="testimonial-author-title">IT Instructor &amp; Participant</p>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <!-- Dynamic Navigation Carousel indicators -->
+                <div id="carousel-dots" class="carousel-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 10: FAQ (ACCORDION) -->
+    <section id="faq" class="faq section-padding">
+        <div class="container text-center">
+            <span class="badge">Common Questions</span>
+            <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+            <p class="section-subtitle">Everything you need to know about joining the WeJAG Tech live webinar.</p>
+            
+            <div class="faq-container">
+                
+                <!-- Q1 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-trigger" aria-expanded="false">
+                        Is this webinar live and beginner-friendly?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Yes! This is a 100% live, interactive 120-minute session hosted on Google Meet by WeJAG Tech. Every concept—from HTML/CSS/JS to React, Express APIs, and MySQL—is explained clearly from the ground up with live Q&amp;A.</p>
+                    </div>
+                </div>
+                
+                <!-- Q2 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-trigger" aria-expanded="false">
+                        Do I need prior coding experience or paid AI tools?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Basic familiarity with computers or beginner coding is more than enough. You do not need any paid AI subscriptions—we demonstrate free and standard tools such as VS Code, Postman, Google Antigravity, ChatGPT, and Gemini so you can follow along easily.</p>
+                    </div>
+                </div>
+                
+                <!-- Q3 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-trigger" aria-expanded="false">
+                        Will we build a complete production app in 2 hours?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>This 2-hour webinar focuses on an introductory guided prototype—a <strong>Student Management System</strong>—connecting a responsive registration frontend, a Node.js/Express REST API tested in Postman, an interactive React dashboard, and MySQL table concepts. You will also receive the demo source code and a 7-stage roadmap to expand it into a full production project afterward.</p>
+                    </div>
+                </div>
+                
+                <!-- Q4 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-trigger" aria-expanded="false">
+                        Will a certificate and recording be provided?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Yes! All registered participants receive a verifiable WeJAG Tech Participation Certificate along with access to the webinar recording, complete demo source code, Prompt Engineering Cheat Sheet, and Full-Stack Learning Roadmap.</p>
+                    </div>
+                </div>
+                
+                <!-- Q5 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-trigger" aria-expanded="false">
+                        How do I join after registering?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>After completing the <span class="dynamic-price-text">₹50</span> registration form and UPI payment, join the official WeJAG Tech WhatsApp group right away. Once your payment is verified, the Google Meet joining link, starter code, and session updates will be shared via WhatsApp and email.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 11: FINAL CTA -->
+    <section class="final-cta section-padding">
+        <div class="container text-center">
+            <div class="cta-box glass-card">
+                <span class="badge"><i class="fas fa-rocket"></i> Limited Live Seats Available</span>
+                <h2 class="cta-title">Build Full-Stack Apps Smarter with AI</h2>
+                <p class="cta-desc">Join WeJAG Tech for 120 minutes of live full-stack demos, responsible AI workflows, and a complete starter kit to launch your developer journey.</p>
+                <div style="font-size: 1.1rem; margin-bottom: 25px; color: var(--accent); font-weight: 700;">Registration Fee: <span class="dynamic-price-text">₹50</span> Only (Includes Certificate, Code &amp; Recording)</div>
+                <a href="register.html" class="btn btn-primary pulse-primary btn-lg"><i class="fas fa-user-plus"></i> Register For <span class="dynamic-price-text">₹50</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 12: FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                
+                <!-- Footer Brand Column -->
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="images/logo.jpeg" alt="WeJAG Tech Logo">
+                        WeJAG <span>Tech</span>
+                    </a>
+                    <p>WeJAG Tech empowers students, beginners, and aspiring developers with practical, hands-on training in Full Stack Web Development and responsible AI-assisted software engineering.</p>
+                    <div class="footer-socials">
+                        <a href="https://chat.whatsapp.com/E1KmCM5jFBqIpKPoXIDudK" class="social-link" style="background-color:#25d366; border-color:#25d366; color:#fff" aria-label="WhatsApp Group" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Footer Links Column -->
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about" class="footer-link"><i class="fas fa-angle-right"></i> Why Attend</a></li>
+                        <li><a href="#curriculum" class="footer-link"><i class="fas fa-angle-right"></i> What You'll Learn</a></li>
+                        <li><a href="#benefits" class="footer-link"><i class="fas fa-angle-right"></i> Participant Giveaways</a></li>
+                        <li><a href="#trainer" class="footer-link"><i class="fas fa-angle-right"></i> Instructor Profile</a></li>
+                        <li><a href="#faq" class="footer-link"><i class="fas fa-angle-right"></i> FAQs</a></li>
+                        <li><a href="register.html" class="footer-link"><i class="fas fa-angle-right"></i> Register (<span class="dynamic-price-text">₹50</span>)</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Contact Column -->
+                <div>
+                    <h4 class="footer-title">Contact Support</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <p style="color:#fff; font-weight:600">Email Address</p>
+                            <a href="mailto:contact@wejagtech.com">contact@wejagtech.com</a>
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <p style="color:#fff; font-weight:600">WhatsApp Group</p>
+                            <a href="https://chat.whatsapp.com/E1KmCM5jFBqIpKPoXIDudK" target="_blank">Join WeJAG Tech WhatsApp Group</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Bottom Copyright bar -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 WeJAG Tech. All Rights Reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="#" class="footer-legal-link">Privacy Policy</a>
+                    <a href="#" class="footer-legal-link">Terms &amp; Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING ACTIONS (WHATSAPP & BACK TO TOP) -->
+    <div class="floating-actions">
+        <!-- Floating Whatsapp Group Link -->
+        <a href="https://chat.whatsapp.com/E1KmCM5jFBqIpKPoXIDudK" 
+           class="floating-btn whatsapp-float" 
+           target="_blank" 
+           aria-label="Join WeJAG Tech WhatsApp Group">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        
+        <!-- Back-to-Top trigger -->
+        <button id="back-to-top" class="floating-btn back-to-top" aria-label="Scroll Back to Top">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+    </div>
+
+    <!-- Script imports -->
+    <script src="js/countdown.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
